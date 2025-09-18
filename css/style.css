@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Imprima&display=swap');
+
+
+:root {
+--primary-color-text: #999999;
+--primary-color-headlines: #6B54B1;
+--primary-color-buttons:#ED9393;
+--primary-color-background:#f1f1f1;
+--primary-color-text-dark:#e9e9e9;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Imprima", sans-serif;
+
+}
+
+.container {
+    width: 100%;
+    color: var(--primary-color-text);
+    background-color: var(--primary-color-background);
+}
+
+.menu {
+display: grid;
+width: 100%;
+grid-template-columns: 1fr 2fr;
+grid-template-rows: 1fr;
+
+.page-menu{
+    justify-self: end;
+}
+
+}
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    width: 73px;
+    height: 66px;
+    justify-content: space-between;
+    align-items: center;
+    border: 3px solid var(--primary-color-headlines);
+    border-radius: 10px;
+    background-color: var(--primary-color-buttons);
+    margin: 15px;
+
+}
+
+.line {
+    width: 39px;
+    height: 5px;
+    background-color: var(--primary-color-headlines);
+    border-radius: 10px;
+    margin: 7px 0;
+}
+.logo-span {
+    display: inline-block;
+    margin: 25px;
+    font-family: "Imprima", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    color: var(--primary-color-headlines);
+}
+
+.profile{
+    text-align: center;
+}
+.profile-image img {
+    display:inline-block;
+    margin: 17px;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+hr{
+    width: 230px;
+    height: 10px;
+    background-color: var(--primary-color-headlines);
+    border-radius: 7px;
+    border: none;
+
+}
+
+.headline h3 {
+    font-family: "Imprima" , sans-serif;
+    font-size: 30px;
+    text-align: center;
+    color: var(--primary-color-headlines);
+    margin: 0;
+}
+
+.frame {
+    width: 100%;
+    text-align: center;
+
+}
+.frame img {
+    display: inline-block;
+    width: 342px;
+    height: 180px;
+    object-fit: cover;
+    margin: 22px;
+}
+.my-clients{
+    width: 100%;
+
+}
+.card{
+    width: 100%;
+    text-align: center;
+    margin-top: 24px;
+}
+
+.card h4{
+font-family: "Imprima", sans-serif;
+font-size: 24px;
+margin: 5px;
+}
+
+.card span{
+display: inline-block;
+color:var(--primary-color-text-dark);
+background-color: var(--primary-color-headlines);
+padding: 4px;
+margin-bottom: 5px;
+
+}
+.card p{
+    margin: 15px;
+}
+.contact{
+    width: 100%;
+    text-align: center;
+    padding-top: 32px;
+}
+
+.contact button {
+    border: none;
+    text-transform: uppercase;
+    font-size: 24px;
+    color:var(--primary-color-headlines);
+    background-color:var(--primary-color-buttons);
+    padding: 15px 51px;
+    margin: 32px;
+
+}
+.social-media{
+    width: 100%;
+    text-align: center;
+    padding-top: 48px;
+
+}
+.social-media-icons ul{
+    list-style: none;
+    padding: 0;
+}
+.social-media-icons ul li {
+    display: inline-block;
+    margin: 19px;
+
+}
+footer {
+text-align: center;
+padding-top: 48px;
+}
